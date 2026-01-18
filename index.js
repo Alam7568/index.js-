@@ -1,7 +1,8 @@
+// print odd number
+
 for (let i = 1; i <= 50; i += 2) {
 console.log(i);
 }
-// print odd number
 
 
 
@@ -20,4 +21,5 @@ for (let i = 0; i < text.length; i++) {
 let fruits = ["mango", "apple", "banana", "orange"];
 for (let i = 0; i < fruits.length; i++) {
     console.log(fruits[i]);
+
 }
